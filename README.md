@@ -1,13 +1,13 @@
 # Hi there 👋, I'm Pedro Tobarra
 
-Senior ML-AI Engineer with experience since 2020 working with technologies like Python, SQL, Kubernetes, AirFlow using frameworks such as PyTorch, PySpark, TensorFlow on cloud platforms like Azure Databricks, Azure Data Lake, Azure ML, Azure Vision, specialized in MLOps, Deep Learning Optimization, Model Performance and Deployments at companies such as Basf, Qwist, Miotek, optimizing models with 50k+ high-resolution images, 1M+ banking transactions, and RAG systems for 2,000+ operators.
+Senior ML-AI Engineer with experience since 2020 working with technologies like Python, SQL, Kubernetes, AirFlow using frameworks such as PyTorch, PySpark, TensorFlow on cloud platforms like Azure Data Lake, Azure ML, Azure Vision, Azure Databricks, specialized in MLOps, Deep Learning Optimization, Model Performance and Deployments at companies such as Basf, Qwist, Miotek, optimizing models with 50k+ high-resolution images, 1M+ banking transactions, and RAG systems for 2,000+ operators.
 
 ## 🚀 About Me
 
 - 🔭 I'm currently working at **UMO** as a developer
 - 🌱 I'm continuously learning and improving my skills
 - 👯 I'm looking to collaborate on interesting projects
-- 💬 Ask me about Python, Kubernetes, AirFlow, PyTorch, Keras, TensorFlow, Scikit-Learn, Azure, Databricks, MLOps, LLMs, RAGs.
+- 💬 Ask me about Python, Kubernetes, AirFlow, PyTorch, Keras, TensorFlow, Scikit-Learn, Azure, MLOps, LLMs, RAGs, Databricks.
 - 📫 How to reach me: [**ptobarra@gmail.com**](mailto:ptobarra@gmail.com)
 - 📍 Located in: **Madrid, Spain**
 
