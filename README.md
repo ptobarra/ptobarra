@@ -7,7 +7,7 @@ Senior ML-AI Engineer with experience since 2020 working with technologies like 
 - 🔭 I'm currently working at **UMO** as a developer
 - 🌱 I'm continuously learning and improving my skills
 - 👯 I'm looking to collaborate on interesting projects
-- 💬 Ask me about Python, Kubernetes, AirFlow, PyTorch, Keras, TensorFlow, Scikit-Learn, Azure, MLOps, LLMs, RAGs, Databricks.
+- 💬 Ask me about Python, MLflow, AirFlow, PyTorch, Keras, TensorFlow, Scikit-Learn, Azure, MLOps, LLMs, RAGs, FastAPI, Docker, Databricks.
 - 📫 How to reach me: [**ptobarra@gmail.com**](mailto:ptobarra@gmail.com)
 - 📍 Located in: **Madrid, Spain**
 
